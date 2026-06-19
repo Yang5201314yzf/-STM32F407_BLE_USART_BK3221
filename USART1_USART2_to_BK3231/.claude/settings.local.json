@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where armcc *)",
+      "Bash(xxd \"c:/Users/Mayn/Desktop/stm32f407/USART1_USART2_to_BK3231/USER/SRC/USART.c\")",
+      "Bash(xxd \"c:/Users/Mayn/Desktop/stm32f407/USART1_USART2_to_BK3231/USER/SRC/USART2.c\")",
+      "Bash(xxd \"c:/Users/Mayn/Desktop/stm32f407/USART1_USART2_to_BK3231/USER/main.c\")"
+    ]
+  }
+}
